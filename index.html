@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Akshit Sharma – Robotics & AI Researcher, Software Developer</title>
+<meta name="claude:search" content="Personal portfolio of Akshit Sharma, an early-career robotics and AI researcher and software developer from Himachal Pradesh, India. Browse ROS 2 simulation projects, a DINOv2 visual-correspondence study, Zenodo preprints, embedded hardware work, web projects and a contact form. Futuristic robotics look with an animated robot arm, LiDAR scan, obstacle map and path-planning hero.">
+<meta name="description" content="Akshit Sharma is an early-career robotics & AI researcher and software developer working on ROS 2, multimodal perception, autonomous navigation and embedded systems.">
+<meta property="og:title" content="Akshit Sharma – Robotics & AI Researcher | Software Developer">
+<meta property="og:description" content="Building intelligent systems at the intersection of robotics, AI and software.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#070B14">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23070B14'/%3E%3Cpath d='M12 48 26 16l14 32M18 38h16' stroke='%233DD9FF' stroke-width='5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M54 20c-6-6-16-3-14 4 2 6 14 4 12 12-2 7-12 7-18 1' stroke='%238B7BFF' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#070B14;--bg2:#0C1322;--ink:#E8EEF8;--mut:#9AA7C0;--cy:#3DD9FF;--bl:#4A7BFF;--vi:#8B7BFF;--ln:rgba(120,160,255,.16);--gl:rgba(18,28,50,.6);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#070B14}}
+:root[data-theme="dark"]{--bg:#070B14}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));height:auto}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Inter,system-ui,sans-serif;background-image:linear-gradient(var(--ln) 1px,transparent 1px),linear-gradient(90deg,var(--ln) 1px,transparent 1px);background-size:56px 56px;background-attachment:fixed}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(900px 500px at 80% 0,rgba(74,123,255,.18),transparent),radial-gradient(700px 500px at 0 60%,rgba(139,123,255,.1),transparent),linear-gradient(rgba(7,11,20,.8),rgba(7,11,20,.92));z-index:-1}
+h1,h2,h3{font-family:'Space Grotesk',Inter,sans-serif;line-height:1.1;margin:0}
+a{color:var(--cy)}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+.w{max-width:1120px;margin:0 auto;padding:0 22px}
+section{padding:92px 0}
+h2{font-size:clamp(30px,4.4vw,48px);letter-spacing:-.02em;margin-bottom:14px}
+.sub{color:var(--mut);max-width:62ch;margin:0 0 40px}
+nav{position:sticky;top:0;z-index:20;background:rgba(7,11,20,.82);backdrop-filter:blur(14px);border-bottom:1px solid var(--ln);padding-top:env(safe-area-inset-top,0px)}
+nav .w{display:flex;align-items:center;gap:18px;height:64px}
+.logo{font:700 20px 'Space Grotesk';color:var(--ink);text-decoration:none;margin-right:auto}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+nav ul a{color:var(--mut);text-decoration:none;font-size:14px;padding:8px 10px;border-radius:8px}nav ul a:hover{color:var(--ink);background:var(--gl)}
+.btn{display:inline-block;font:500 15px Inter;padding:12px 20px;border-radius:10px;text-decoration:none;border:1px solid var(--ln);color:var(--ink);background:var(--gl);cursor:pointer;transition:.2s}
+.btn:hover{border-color:var(--cy);transform:translateY(-2px)}
+.btn.p{background:linear-gradient(135deg,var(--bl),var(--cy));color:#04101f;border:0;font-weight:700}
+#menu{display:none;background:none;border:1px solid var(--ln);color:var(--ink);border-radius:8px;padding:8px 12px}
+@media(max-width:980px){#menu{display:block}nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:12px 22px;border-bottom:1px solid var(--ln)}nav ul.o{display:flex}nav .cvb{display:none}}
+#home{padding:70px 0 40px;min-height:calc(100vh - 64px);display:flex;align-items:center}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.hi{color:var(--cy);font:500 15px 'Space Grotesk';letter-spacing:.14em}
+h1{font-size:clamp(46px,8vw,92px);letter-spacing:-.035em;margin:8px 0 14px}
+.role{font:500 clamp(20px,3vw,27px) 'Space Grotesk';color:var(--vi);min-height:1.4em}
+.role::after{content:"|";color:var(--cy);animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.lead{color:var(--mut);max-width:52ch;margin:18px 0 26px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.soc a{width:42px;height:42px;display:inline-grid;place-items:center;border:1px solid var(--ln);border-radius:10px;color:var(--ink)}
+.soc a:hover{border-color:var(--cy)}
+.art{overflow:hidden;border:1px solid var(--ln);border-radius:20px;background:var(--gl);padding:8px;box-shadow:0 0 80px rgba(74,123,255,.14)}
+.sw{transform-origin:200px 330px;animation:sw 6s ease-in-out infinite alternate}@keyframes sw{from{transform:rotate(-38deg)}to{transform:rotate(38deg)}}
+.pl{animation:pl 3s ease-out infinite;transform-origin:center;transform-box:fill-box}@keyframes pl{from{transform:scale(.6);opacity:.9}to{transform:scale(2.4);opacity:0}}
+.fl{animation:fl 5s ease-in-out infinite alternate}@keyframes fl{to{transform:translateY(-8px)}}
+.grid{display:grid;gap:18px;grid-template-columns:minmax(0,1fr)}.grid>*{min-width:0}.pub>div:last-child{min-width:0;overflow-wrap:anywhere}
+.g3{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.card{background:var(--gl);border:1px solid var(--ln);border-radius:16px;padding:24px;backdrop-filter:blur(8px);transition:.25s}
+.card:hover{border-color:rgba(61,217,255,.5)}
+.card h3{font-size:20px;margin-bottom:8px}.card p,.card li{color:var(--mut);font-size:15px}
+.card ul{padding-left:18px;margin:8px 0 0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0}
+.tg{font-size:12.5px;padding:3px 10px;border-radius:99px;border:1px solid var(--ln);color:#BFD0F0;background:rgba(74,123,255,.1)}
+.badge{display:inline-block;font:500 12px 'Space Grotesk';padding:3px 10px;border-radius:6px;margin-bottom:12px}
+.b-sim{background:rgba(61,217,255,.12);color:var(--cy)}.b-lit{background:rgba(139,123,255,.15);color:#B9AEFF}.b-on{background:rgba(255,190,80,.13);color:#FFC96B}.b-hw{background:rgba(90,230,160,.13);color:#6FEAB0}
+.b-on::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:#FFC96B;margin-right:7px;animation:bl 1.4s infinite}
+.proj{display:grid;grid-template-columns:1.1fr 1fr;gap:26px;margin-bottom:20px}
+@media(max-width:820px){.proj{grid-template-columns:1fr}}
+.proj h3{font-size:24px}
+.pipe{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:16px 0;font-size:13px}
+.pipe span{border:1px solid var(--cy);color:var(--cy);padding:6px 10px;border-radius:8px;background:rgba(61,217,255,.06)}.pipe i{color:var(--mut);font-style:normal}
+.met{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.met div{flex:1;min-width:90px;border:1px solid var(--ln);border-radius:10px;padding:10px;text-align:center;font:700 22px 'Space Grotesk'}.met small{display:block;font:400 12px Inter;color:var(--mut)}
+.vis{border:1px dashed var(--ln);border-radius:12px;display:grid;place-items:center;min-height:200px;background:rgba(5,9,18,.5)}
+.hw{border-radius:6px;border-left:3px solid #6FEAB0;background:linear-gradient(90deg,rgba(90,230,160,.07),var(--gl))}
+.tl{position:relative;border-left:2px solid var(--ln);margin-left:8px;padding-left:28px}
+.tl button{all:unset;box-sizing:border-box;display:block;width:100%;cursor:pointer;position:relative;margin-bottom:14px;background:var(--gl);border:1px solid var(--ln);border-radius:14px;padding:16px 20px}
+.tl button::before{content:"";position:absolute;left:-37px;top:22px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:2px solid var(--cy)}
+.tl button[aria-expanded=true]{border-color:var(--cy)}.tl button[aria-expanded=true]::before{background:var(--cy)}
+.tl b{font:700 17px 'Space Grotesk'}.tl small{display:block;color:var(--cy);font-size:13px}
+.tl .d{display:none;color:var(--mut);font-size:15px;margin-top:8px}.tl button[aria-expanded=true] .d{display:block}
+.pub{display:flex;gap:18px;align-items:flex-start}.pub .y{font:700 28px 'Space Grotesk';color:var(--vi)}
+.sk h3{font-size:17px;color:var(--cy)}
+.edu .y{color:var(--cy);font-size:14px}
+form{display:grid;gap:14px}label{font-size:14px;color:var(--mut);display:grid;gap:6px}
+input,textarea{font:inherit;color:var(--ink);background:rgba(5,9,18,.7);border:1px solid var(--ln);border-radius:10px;padding:12px}
+.hp{position:absolute;left:-9999px}
+#st{min-height:24px;font-size:15px}
+footer{padding:30px 0;color:var(--mut);font-size:14px;border-top:1px solid var(--ln);text-align:center}
+#top{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));opacity:0;pointer-events:none;transition:.2s;z-index:15;border-radius:50%;width:46px;height:46px;padding:0}#top.s{opacity:1;pointer-events:auto}
+.rv{opacity:0;transition:opacity .8s}.rv.in{opacity:1}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}.rv{opacity:1}}
+
+nav ul a.act{color:var(--cy);background:var(--gl)}
+.card:hover{transform:translateY(-3px)}
+.rv{transform:translateY(14px);transition:opacity .8s,transform .8s}.rv.in{transform:none}
+.hwv{height:64px;margin:0 0 12px;display:block}
+#bg{position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.55}
+@media(prefers-reduced-motion:reduce){.rv{transform:none}}
+
+/* ===== ROBOTICS HUD ===== */
+:root{--mono:'JetBrains Mono',ui-monospace,Menlo,monospace;--am:#FFC96B;--gr:#6FEAB0}
+body{background-image:linear-gradient(rgba(61,217,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(61,217,255,.07) 1px,transparent 1px),linear-gradient(rgba(120,160,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(120,160,255,.05) 1px,transparent 1px);background-size:224px 224px,224px 224px,28px 28px,28px 28px}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:30;background:repeating-linear-gradient(transparent 0 2px,rgba(0,0,0,.16) 2px 3px),radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.5))}
+#pg{position:fixed;top:0;left:0;height:2px;width:0;z-index:40;background:linear-gradient(90deg,var(--bl),var(--cy));box-shadow:0 0 10px var(--cy)}
+.logo{letter-spacing:.08em}.logo::after{content:"_";color:var(--cy);animation:bl 1s steps(1) infinite}
+nav ul a{font-size:14px;border-radius:2px}
+nav ul a.act::before{content:"[ ";color:var(--cy)}nav ul a.act::after{content:" ]";color:var(--cy)}
+.sys{font:500 13px Inter;color:var(--gr);white-space:nowrap}.sys::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--gr);margin-right:8px;box-shadow:0 0 8px var(--gr);animation:bl 1.6s infinite}
+@media(max-width:1120px){.sys{display:none}}
+.btn{font:500 15px Inter;border:0;border-radius:0;box-shadow:inset 0 0 0 1px var(--ln);clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
+.btn:hover{box-shadow:inset 0 0 0 1px var(--cy),0 0 18px rgba(61,217,255,.3)}.btn.p{box-shadow:none}
+.hi,.badge{font-family:'Space Grotesk',Inter,sans-serif}
+.hi{font-size:15px;letter-spacing:.14em;color:var(--cy)}
+h1{text-shadow:2px 0 rgba(61,217,255,.35),-2px 0 rgba(139,123,255,.35);animation:gl 7s steps(1) infinite}
+@keyframes gl{0%,95%,100%{transform:none}96%{transform:translate(3px,0) skewX(-4deg)}97%{transform:translate(-3px,1px)}98%{transform:translate(2px,-1px) skewX(3deg)}}
+.role{font-size:clamp(20px,3vw,27px)}
+.sub{font-size:16px}
+.hstat{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 24px}.hstat div{font:400 13px Inter;color:var(--mut);border-left:2px solid var(--cy);background:linear-gradient(90deg,rgba(61,217,255,.09),transparent);padding:6px 14px 6px 10px}.hstat b{display:block;font:700 20px 'Space Grotesk';color:var(--ink);letter-spacing:0;text-transform:none}
+.hero{grid-template-columns:1fr 1.1fr}
+.art{border-radius:4px;padding:6px 6px 0;border-color:rgba(61,217,255,.35);box-shadow:0 0 60px rgba(61,217,255,.12),inset 0 0 40px rgba(61,217,255,.05);background:rgba(8,13,26,.75)}
+.sw{transform-origin:240px 382px;animation:sw 6s ease-in-out infinite alternate}@keyframes sw{from{transform:rotate(-70deg)}to{transform:rotate(70deg)}}
+.pt{animation:tw 3s ease-in-out infinite}@keyframes tw{0%,100%{opacity:.1}50%{opacity:1}}
+.nn{animation:tw 2.4s ease-in-out infinite}
+.df{stroke-dasharray:4 6;animation:df 1s linear infinite}@keyframes df{to{stroke-dashoffset:-20}}
+.pwm{animation:pm 1.2s linear infinite}@keyframes pm{to{transform:translate(138px,0)}}
+.bk{animation:bl 1.2s steps(1) infinite}
+.tick{overflow:hidden;white-space:nowrap;border-top:1px solid var(--ln);font:500 12px Inter;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);padding:7px 0}.tick span{display:inline-block;animation:mq 26s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.card,.tl button{border-radius:3px;position:relative}
+.card::before,.card::after,.tl button::after,.tl button:after{content:"";position:absolute;width:12px;height:12px;border:2px solid var(--cy);opacity:.65;pointer-events:none;transition:.25s}
+.card::before{top:-1px;left:-1px;border-right:0;border-bottom:0}.card::after{bottom:-1px;right:-1px;border-left:0;border-top:0}
+.card:hover::before,.card:hover::after{width:24px;height:24px;opacity:1}.card:hover{box-shadow:0 0 28px rgba(61,217,255,.12)}
+.tl button::after{right:-1px;bottom:-1px;border-left:0;border-top:0}
+.tl button::before{border-radius:0;transform:rotate(45deg);box-shadow:0 0 10px rgba(61,217,255,.5)}
+.badge{border-radius:2px;font-size:12.5px;letter-spacing:.02em;border:1px solid currentColor}
+.tg{border-radius:2px}.pipe span{border-radius:2px}.met div{border-radius:2px;border-color:rgba(61,217,255,.3)}
+.vis{border:1px solid rgba(61,217,255,.25);border-radius:2px;background:radial-gradient(circle at 50% 50%,rgba(61,217,255,.06),rgba(5,9,18,.7))}
+.tag{display:block;font:500 15px 'Space Grotesk',Inter,sans-serif;letter-spacing:.08em;color:var(--cy);margin-bottom:12px}.tag::after{content:"";display:inline-block;vertical-align:middle;margin-left:14px;height:1px;width:min(260px,30vw);background:linear-gradient(90deg,var(--cy),transparent)}
+section h2::after{content:"";display:block;width:84px;height:3px;margin-top:14px;background:repeating-linear-gradient(90deg,var(--cy) 0 12px,transparent 12px 16px)}
+input,textarea{border-radius:2px}input:focus,textarea:focus{border-color:var(--cy);box-shadow:0 0 14px rgba(61,217,255,.25)}
+footer{font-size:14px}
+#top{border-radius:2px;clip-path:none}
+
+/* header + hero v2 */
+nav .w{height:70px;gap:14px}
+.logo{display:flex;align-items:center;gap:12px;letter-spacing:0}.logo::after{content:none}
+.logo b{display:block;font:700 17px/1.1 'Space Grotesk'}.logo small{display:block;font:500 11px 'Space Grotesk';color:var(--cy);letter-spacing:.16em;text-transform:uppercase;margin-top:2px}
+.logo svg{filter:drop-shadow(0 0 8px rgba(61,217,255,.5));flex:none}
+nav::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--cy) 20%,var(--bl) 50%,var(--vi) 80%,transparent);opacity:.75}
+nav ul{gap:2px}nav ul a{position:relative;padding:9px 13px}
+nav ul a.act::before{content:none}nav ul a.act::after{content:"";position:absolute;left:13px;right:13px;bottom:-13px;height:2px;background:var(--cy);box-shadow:0 0 10px var(--cy)}
+.sys{padding:6px 12px;border:1px solid rgba(111,234,176,.35);background:rgba(111,234,176,.07);border-radius:2px}
+@media(max-width:980px){nav ul a.act::after{left:0;right:auto;top:8px;bottom:8px;width:2px;height:auto}}
+.sw{transform-origin:134px 486px}
+.pwm{animation:pm2 1.2s linear infinite}@keyframes pm2{from{transform:translateX(-40px)}to{transform:translateX(0)}}
+
+/* layout + header fixes */
+.w{max-width:1560px;padding:0 clamp(20px,4.5vw,72px)}
+section{padding:clamp(72px,9vw,120px) 0}
+.hero{min-height:calc(100vh - 70px)}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,72px)}
+h1{font-size:clamp(52px,6.4vw,112px)}
+.logo{white-space:nowrap;flex:none}.logo b{white-space:nowrap;font-size:16px}.logo small{white-space:nowrap;letter-spacing:.12em;font-size:10.5px}
+.btn,.sys,nav ul a{white-space:nowrap}
+nav ul{flex:1;justify-content:center;min-width:0}nav ul a{padding:9px 11px;font-size:14px}
+@media(max-width:1500px){.sys{display:none}}
+@media(max-width:1180px){nav ul a{padding:9px 8px;font-size:13px}}
+.grid,.cards{gap:clamp(16px,2vw,28px)}
+
+/* places map */
+.mapgrid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,4vw,64px);align-items:center;margin-top:28px}
+.mapcard{padding:18px;text-align:center}.mapcard svg{width:100%;max-height:660px;display:block;margin:0 auto}
+.mapcard .land{fill:rgba(61,217,255,.08);stroke:#3DD9FF;stroke-opacity:.7;stroke-width:1.3;stroke-linejoin:round;filter:drop-shadow(0 0 12px rgba(61,217,255,.25))}
+.mapcard .gr{fill:none;stroke:#4A7BFF;stroke-opacity:.18;stroke-width:.6}
+.mapcard .sea{font:italic 11px Inter;fill:#4A7BFF;fill-opacity:.7;letter-spacing:.08em}
+.mk{cursor:pointer}.mk .dot{fill:#3DD9FF;stroke:#070B14;stroke-width:2;transition:.2s}.mk .pu{fill:none;stroke:#3DD9FF;stroke-width:1.5;animation:pu 2.6s ease-out infinite;animation-delay:var(--d);transform-box:fill-box;transform-origin:center}
+.mk text{font:600 12.5px 'Space Grotesk',Inter,sans-serif;fill:#E8EEF8;paint-order:stroke;stroke:#070B14;stroke-width:3.5px;stroke-linejoin:round}
+.mk.on .dot{fill:#FFC96B}.mk.on .pu{stroke:#FFC96B}.mk.on text{fill:#FFC96B}
+@keyframes pu{0%{transform:scale(.5);opacity:.9}100%{transform:scale(3.2);opacity:0}}
+.cap{display:block;margin-top:8px;color:var(--mut);font-size:12px}
+.plist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.plist li{display:flex;align-items:center;gap:14px;padding:16px 18px;border:1px solid rgba(61,217,255,.22);background:rgba(12,19,34,.6);border-radius:3px;cursor:pointer;transition:.2s}
+.plist li span{flex:none;width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:rgba(61,217,255,.14);border:1px solid var(--cy);color:var(--cy);font:700 14px 'Space Grotesk'}
+.plist li b{display:block;font:600 17px 'Space Grotesk';color:var(--ink)}.plist li small{color:var(--mut);font-size:13.5px}
+.plist li.on{border-color:#FFC96B;background:rgba(255,201,107,.08);transform:translateX(4px)}.plist li.on span{border-color:#FFC96B;color:#FFC96B;background:rgba(255,201,107,.14)}
+@media(max-width:900px){.mapgrid{grid-template-columns:1fr}.mapcard svg{max-height:520px}}@media(max-width:520px){.plist{grid-template-columns:1fr}}
+
+.mapgrid{grid-template-columns:1fr}.mapcard{max-width:780px;margin:0 auto;width:100%}.mapcard svg{max-height:720px}
+.mk text{font-size:13px}
+</style>
+</head>
+<body>
+<div id="pg"></div>
+<canvas id="bg" aria-hidden="true"></canvas>
+<nav aria-label="Main"><div class="w"><a class="logo" href="#home" aria-label="Akshit Sharma, home"><svg width="36" height="36" viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3 35 11.500v17L20 37 5 28.500v-17Z" fill="#0C1322" stroke="#3DD9FF" stroke-width="2"/><path d="M13 27 20 12l7 15M16 22h8" fill="none" stroke="#E8EEF8" stroke-width="2.400" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="12" r="2.200" fill="#3DD9FF"/></svg><span><b>Akshit Sharma</b><small>Robotics &amp; AI</small></span></a>
+<ul id="nl"></ul><a class="btn p cvb" href="#contact" data-cv>Download CV</a><button id="menu" aria-label="Menu" aria-expanded="false">Menu</button></div></nav>
+
+<main>
+<section id="home"><div class="w hero">
+<div>
+<div class="hi">HELLO, I'M</div>
+<h1>AKSHIT SHARMA</h1>
+<div class="role" id="role" aria-live="off">Robotics &amp; AI Researcher</div>
+<p class="lead">I build intelligent systems by combining robotics, artificial intelligence, software engineering and physical hardware. My work explores how machines perceive, learn, coordinate and interact with the world.</p>
+<div class="hstat"><div><b>03</b>Zenodo records</div><div><b>768-d</b>fused features (sim)</div><div><b>20×20</b>occupancy grid (sim)</div></div>
+<div class="row"><a class="btn p" href="#projects">Explore my work</a><a class="btn" href="#contact">Let's connect</a><a class="btn" href="#contact" data-cv>Download CV</a><span class="soc" id="soc"></span></div>
+</div>
+<div class="art hud" role="img" aria-label="Robot cell with a moving arm, LiDAR scan and point cloud, feeding a four-step pipeline: perceive with sensor fusion and an obstacle map, plan a route, decide with a neural network, and act through motor control">
+<svg id="hs" viewBox="0 0 480 540" width="100%" font-family="Space Grotesk,Inter,sans-serif">
+<defs><linearGradient id="ls" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#3DD9FF" stop-opacity=".6"/><stop offset="1" stop-color="#3DD9FF" stop-opacity="0"/></linearGradient><clipPath id="cp"><rect x="24" y="72" width="220" height="444"/></clipPath><clipPath id="pw"><rect x="270" y="426" width="176" height="30"/></clipPath></defs>
+<g fill="#9AA7C0" font-size="10" letter-spacing="1.5"><text x="24" y="28">SEE  →  THINK  →  ACT</text><circle class="bk" cx="364" cy="25" r="3" fill="#6FEAB0"/><text x="372" y="28" fill="#6FEAB0">LIVE SIMULATION</text></g>
+<path d="M12 56V38H30M450 38H468V56M468 504V522H450M30 522H12V504" fill="none" stroke="#3DD9FF" stroke-width="2"/>
+<rect x="24" y="72" width="220" height="444" fill="#0A1020" fill-opacity=".6" stroke="#3DD9FF" stroke-opacity=".3"/><text x="32" y="86" font-size="8" fill="#9AA7C0" letter-spacing="1">ROBOT CELL</text>
+<g clip-path="url(#cp)"><g fill="none" stroke="#4A7BFF" stroke-opacity=".3"><circle cx="134" cy="486" r="60"/><circle cx="134" cy="486" r="120"/><circle cx="134" cy="486" r="180"/><path stroke-dasharray="3 5" d="M134 486V300M134 486 52 404M134 486 216 404"/></g>
+<g fill="#4A7BFF" fill-opacity=".8" font-size="8"><text x="138" y="430">2 m</text><text x="138" y="370">4 m</text><text x="138" y="310">6 m</text></g>
+<g class="sw"><path d="M134 486 62 289A210 210 0 0 1 206 289Z" fill="url(#ls)"/><path d="M134 486V280" stroke="#3DD9FF" stroke-opacity=".7"/></g><g id="pc"></g></g>
+<g class="fl"><path d="M92 206V196H102M118 196H128V206M128 222V232H118M102 232H92V222" fill="none" stroke="#8B7BFF" stroke-width="1.5"/><rect x="103" y="207" width="16" height="16" fill="#8B7BFF" fill-opacity=".2" stroke="#8B7BFF"/><text x="92" y="191" font-size="8" fill="#B9AEFF">object 97%</text></g>
+<rect x="84" y="488" width="100" height="22" rx="3" fill="#121C33" stroke="#4A7BFF"/><text x="134" y="503" font-size="8" fill="#9AA7C0" text-anchor="middle" letter-spacing="1">BASE</text>
+<g transform="translate(134 488)"><g><animateTransform attributeName="transform" type="rotate" values="-20;14;-20" dur="6s" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/>
+<path d="M0 0V-100" stroke="#3D8BFF" stroke-width="13" stroke-linecap="round"/><path d="M0 -4V-96" stroke="#BFEFFF" stroke-opacity=".45" stroke-width="2.5"/><circle r="10" fill="#070B14" stroke="#3DD9FF" stroke-width="3"/>
+<g transform="translate(0 -100)"><animateTransform attributeName="transform" type="rotate" additive="sum" values="40;78;40" dur="6s" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/>
+<path d="M0 0V-85" stroke="#3DB4FF" stroke-width="11" stroke-linecap="round"/><path d="M0 -4V-81" stroke="#BFEFFF" stroke-opacity=".45" stroke-width="2"/><circle r="9" fill="#070B14" stroke="#3DD9FF" stroke-width="3"/>
+<g transform="translate(0 -85)"><animateTransform attributeName="transform" type="rotate" additive="sum" values="-35;5;-35" dur="6s" calcMode="spline" keyTimes="0;.5;1" keySplines=".45 0 .55 1;.45 0 .55 1" repeatCount="indefinite"/>
+<path d="M0 -8 -34 -96 34 -96Z" fill="#8B7BFF" fill-opacity=".12" stroke="#8B7BFF" stroke-opacity=".5" stroke-dasharray="3 3"/><path d="M0 0V-18" stroke="#9AA7C0" stroke-width="6" stroke-linecap="round"/><rect x="-6" y="-26" width="12" height="9" rx="2" fill="#0C1322" stroke="#8B7BFF"/><path d="M-9 -22 -12 -36M9 -22 12 -36" stroke="#E8EEF8" stroke-width="3" stroke-linecap="round"/><circle r="7" fill="#070B14" stroke="#8B7BFF" stroke-width="3"/></g></g></g></g>
+<g id="chips"></g>
+<path class="df" d="M252 60V504" fill="none" stroke="#3DD9FF" stroke-opacity=".5"/><path d="M249 99 254 102 249 105M249 215 254 218 249 221M249 331 254 334 249 337M249 447 254 450 249 453" fill="none" stroke="#3DD9FF"/>
+<path d="M353 157 358 162 363 157M353 273 358 278 363 273M353 389 358 394 363 389" fill="none" stroke="#9AA7C0"/>
+<rect x="260" y="48" width="196" height="108" fill="#0C1322" fill-opacity=".6" stroke="#3DD9FF" stroke-opacity=".55"/><circle cx="274" cy="62" r="8" fill="#3DD9FF"/><text x="274" y="65" font-size="9" font-weight="700" fill="#04101f" text-anchor="middle">1</text><text x="288" y="65" font-size="10" font-weight="700" letter-spacing="1" fill="#3DD9FF">PERCEIVE</text><text x="450" y="65" font-size="8" fill="#9AA7C0" text-anchor="end">what is around me?</text><rect x="260" y="164" width="196" height="108" fill="#0C1322" fill-opacity=".6" stroke="#6FEAB0" stroke-opacity=".55"/><circle cx="274" cy="178" r="8" fill="#6FEAB0"/><text x="274" y="181" font-size="9" font-weight="700" fill="#04101f" text-anchor="middle">2</text><text x="288" y="181" font-size="10" font-weight="700" letter-spacing="1" fill="#6FEAB0">PLAN</text><text x="450" y="181" font-size="8" fill="#9AA7C0" text-anchor="end">where do I go?</text><rect x="260" y="280" width="196" height="108" fill="#0C1322" fill-opacity=".6" stroke="#8B7BFF" stroke-opacity=".55"/><circle cx="274" cy="294" r="8" fill="#8B7BFF"/><text x="274" y="297" font-size="9" font-weight="700" fill="#04101f" text-anchor="middle">3</text><text x="288" y="297" font-size="10" font-weight="700" letter-spacing="1" fill="#8B7BFF">DECIDE</text><text x="450" y="297" font-size="8" fill="#9AA7C0" text-anchor="end">what should I do?</text><rect x="260" y="396" width="196" height="108" fill="#0C1322" fill-opacity=".6" stroke="#FFC96B" stroke-opacity=".55"/><circle cx="274" cy="410" r="8" fill="#FFC96B"/><text x="274" y="413" font-size="9" font-weight="700" fill="#04101f" text-anchor="middle">4</text><text x="288" y="413" font-size="10" font-weight="700" letter-spacing="1" fill="#FFC96B">ACT</text><text x="450" y="413" font-size="8" fill="#9AA7C0" text-anchor="end">move the motors</text>
+<g font-size="7.5" fill="#9AA7C0"><text x="270" y="82">Camera</text><rect x="270" y="85" width="56" height="7" fill="#8B7BFF"/><text x="270" y="102">LiDAR</text><rect x="270" y="105" width="28" height="7" fill="#3DD9FF"/><text x="270" y="124">Fused: one combined view</text><rect x="270" y="127" width="56" height="7" fill="#8B7BFF"/><rect x="326" y="127" width="28" height="7" fill="#3DD9FF"/><path d="M270 113V122" stroke="#9AA7C0"/>
+<text x="380" y="78">Obstacle map</text><rect x="379" y="81" width="66" height="66" fill="none" stroke="#3DD9FF" stroke-opacity=".4"/><g id="og" transform="translate(380 82)"></g>
+<g stroke="#4A7BFF" stroke-opacity=".18"><path d="M292 190V264M314 190V264M336 190V264M358 190V264M380 190V264M402 190V264M424 190V264M270 209H446M270 227H446M270 246H446"/></g><g fill="#4A7BFF" fill-opacity=".35" stroke="#4A7BFF"><rect x="314" y="209" width="22" height="18"/><rect x="358" y="227" width="22" height="19"/><rect x="292" y="246" width="22" height="18"/></g>
+<path id="ap" class="df" d="M280 254V200H347V218H392V236H432" fill="none" stroke="#6FEAB0" stroke-width="2"/><circle cx="280" cy="254" r="4" fill="#6FEAB0"/><circle cx="432" cy="236" r="6" fill="none" stroke="#FFC96B"/><circle r="4" fill="#3DD9FF"><animateMotion dur="5s" repeatCount="indefinite"><mpath href="#ap"/></animateMotion></circle>
+<g id="nn"></g><text x="300" y="386" text-anchor="middle">sensors</text><text x="358" y="386" text-anchor="middle">thinking</text><text x="416" y="386" text-anchor="middle">action</text>
+<rect x="270" y="426" width="176" height="30" fill="#0C1322" fill-opacity=".6" stroke="#FFC96B" stroke-opacity=".4"/><g clip-path="url(#pw)"><g transform="translate(270 0)"><path class="pwm" d="M0 452V430H15V452H40V430H55V452H80V430H95V452H120V430H135V452H160V430H175V452H200V430H215V452H240V430H255V452H280V430H295V452" fill="none" stroke="#FFC96B" stroke-width="1.5"/></g></g>
+<text x="270" y="474" font-size="9" fill="#C9D6EE">Motor power: <tspan id="pwm" fill="#FFC96B">62%</tspan></text><text x="270" y="490" font-size="8">Steady and stable under changing load</text></g>
+<text id="tel" x="240" y="538" font-size="9" fill="#6FEAB0" text-anchor="middle"></text></svg>
+<div class="tick" aria-hidden="true"><span>Sensing &nbsp;·&nbsp; Mapping &nbsp;·&nbsp; Planning &nbsp;·&nbsp; Learning &nbsp;·&nbsp; Moving &nbsp;·&nbsp; Safe operation &nbsp;·&nbsp; Sensing &nbsp;·&nbsp; Mapping &nbsp;·&nbsp; Planning &nbsp;·&nbsp; Learning &nbsp;·&nbsp; Moving &nbsp;·&nbsp; Safe operation &nbsp;·&nbsp;</span></div></div>
+</div></section>
+
+<section id="about"><div class="w">
+<h2>Beyond code. Into intelligent systems.</h2>
+<div class="grid g2"><div style="color:var(--mut)">
+<p>I'm Akshit Sharma, a Computer Science graduate with an interdisciplinary interest in robotics, artificial intelligence and software development. My work spans ROS 2-based autonomous robotics, multimodal perception, multi-robot coordination, full-stack applications and embedded hardware systems.</p>
+<p>I enjoy understanding how intelligent systems work from the ground up, from processing sensor information and developing algorithms to integrating software with physical hardware.</p>
+<p>My current research direction is focused on learning-based robot navigation, imitation learning, multimodal perception and safe autonomous systems. Alongside research, I have developed and maintained real-world websites, worked with databases and APIs, and conducted hands-on technical training in robotics and embedded systems.</p>
+<p>I am continuously exploring opportunities to contribute to meaningful research, engineering and technology development.</p></div>
+<div class="card"><h3>At a glance</h3><ul>
+<li>Computer Science background</li><li>Three Zenodo research records</li><li>IIT Roorkee research internship</li><li>Software development and website administration experience</li><li>Robotics and AI STEM training</li><li>Open to international opportunities and relocation</li></ul></div></div>
+</div></section>
+
+<section id="research"><div class="w">
+<h2>Research interests</h2>
+<p class="sub">Directions I work in or am building toward. Cards marked "Project experience" connect to work below; the rest are developing interests.</p>
+<div class="grid g3" id="ri"></div>
+</div></section>
+
+<section id="projects"><div class="w">
+<h2>Featured robotics &amp; AI projects</h2>
+<p class="sub">All four are simulation, dataset-based or literature-based work. None involve physical robot deployment.</p>
+<article class="card proj"><div>
+<span class="badge b-sim">Simulation study</span>
+<h3>RGB–LiDAR feature-level fusion for local occupancy estimation and reactive navigation</h3>
+<p>Developed a multimodal perception model with separate visual and LiDAR feature-extraction branches. About 512 visual and 256 LiDAR features are combined into a 768-dimensional representation that predicts a 20 × 20 local occupancy grid. The learned estimate feeds a modular ROS 2/Gazebo reactive-navigation pipeline, connecting perception with obstacle avoidance.</p>
+<div class="met"><div>0.910<small>Precision</small></div><div>0.890<small>Recall</small></div><div>0.818<small>IoU</small></div></div>
+<p style="font-size:13px">Metrics are from a controlled simulation study.</p>
+<div class="tags" id="t1"></div><p><a href="https://doi.org/10.5281/zenodo.22721365" target="_blank" rel="noopener">Read the Zenodo record</a></p></div>
+<div class="vis"><div class="pipe" style="flex-direction:column;align-items:stretch;text-align:center;padding:16px;width:100%"><span>RGB camera + 2D LiDAR</span><i>↓</i><span>Feature extraction (512 + 256)</span><i>↓</i><span>Feature fusion (768-d)</span><i>↓</i><span>20 × 20 occupancy grid</span><i>↓</i><span>Reactive navigation (ROS 2 / Gazebo)</span></div></div></article>
+
+<article class="card proj"><div>
+<span class="badge b-sim">Simulation study, static map</span>
+<h3>Multi-robot coordination and autonomous inspection using ROS 2</h3>
+<p>Built a three-robot TurtleBot3 inspection testbed in ROS 2 Humble and Gazebo Classic. Each robot runs in its own namespace with independent TF2 frames, odometry and sensor streams.</p>
+<ul><li>Custom A* planning on a static-world occupancy grid</li><li>Odometry-based waypoint following</li><li>LiDAR-based obstacle stop/resume handling</li><li>Failure detection and failure-aware waypoint reassignment</li><li>Separate failure-injection experiments on mission continuity</li></ul>
+<div class="tags" id="t2"></div><p><a href="https://doi.org/10.5281/zenodo.24089918" target="_blank" rel="noopener">Read the Zenodo record</a></p></div>
+<div class="vis"><svg viewBox="0 0 300 200" width="100%" aria-label="Three robots linked to a coordinator"><g stroke="#3DD9FF" stroke-opacity=".5" fill="none" stroke-dasharray="4 4"><path d="M150 100 60 50M150 100 240 50M150 100 150 170"/></g><circle cx="150" cy="100" r="16" fill="#0C1322" stroke="#8B7BFF" stroke-width="2"/><text x="150" y="104" fill="#E8EEF8" font-size="9" text-anchor="middle">plan</text><g fill="#0C1322" stroke="#3DD9FF" stroke-width="2"><circle cx="60" cy="50" r="14"/><circle cx="240" cy="50" r="14"/><circle cx="150" cy="170" r="14"/></g><g fill="#9AA7C0" font-size="10" text-anchor="middle"><text x="60" y="78">robot 1</text><text x="240" y="78">robot 2</text><text x="150" y="198">robot 3</text></g><circle r="4" fill="#3DD9FF"><animateMotion dur="3s" repeatCount="indefinite" path="M150 100 60 50 150 100 240 50 150 100 150 170 150 100"/></circle></svg></div></article>
+
+<article class="card proj"><div>
+<span class="badge b-sim">Computer vision study</span>
+<h3>DeformableFusion: visual correspondence and geometric consistency under deformation</h3>
+<p>Studies how reliably a robot can match what it sees across frames when a surface deforms. Frozen DINOv2 features are matched by mutual nearest neighbours, ranked by match margin, and checked with depth-derived 3D rigid verification (Kabsch, RANSAC). Margin rules were set on a validation block, then frozen for 156 held-out frames.</p>
+<div class="met"><div>66.5%<small>PCK@10</small></div><div>90.1%<small>PCK@20</small></div><div>13.9 px<small>Mean error</small></div></div>
+<p style="font-size:13px">Top 25% of matches by margin, against 52.6% PCK@10 and 17.8 px for all matches. Selection keeps 25.5% of matches. One sequence (EPFL Kinect T-shirt); reference tracks are SIFT-derived, not manual ground truth.</p>
+<div class="tags" id="t4"></div><p><a href="https://github.com/Akshit-Sh/DeformableFusion" target="_blank" rel="noopener">View the code on GitHub</a></p></div>
+<div class="vis"><div class="pipe" style="flex-direction:column;align-items:stretch;text-align:center;padding:16px;width:100%"><span>Source frame + deformed frame</span><i>↓</i><span>Frozen DINOv2 features</span><i>↓</i><span>Mutual nearest-neighbour matches</span><i>↓</i><span>Keep top 25% by match margin</span><i>↓</i><span>3D rigid check (Kabsch + RANSAC)</span></div></div></article>
+<article class="card proj"><div>
+<span class="badge b-lit">Literature-based analysis and proposal, not implemented</span>
+<h3>Long-term reliability in multi-robot inspection</h3>
+<p>Explores sensor degradation, environmental change and information reliability in long-running robotic inspection systems, and proposes an evidence-aware coordination framework for decision-making under uncertainty. It has not been implemented or experimentally validated.</p>
+<p><a href="https://doi.org/10.5281/zenodo.24445572" target="_blank" rel="noopener">Read the Zenodo record</a></p></div>
+<div class="vis"><svg viewBox="0 0 300 200" width="100%" aria-label="Robots with uncertain sensor readings feeding an evidence-aware coordinator"><g fill="none" stroke="#8B7BFF" stroke-opacity=".6"><circle cx="70" cy="70" r="32" stroke-dasharray="3 5"/><circle cx="70" cy="140" r="22" stroke-dasharray="3 5"/><path d="M104 75Q150 60 190 100M92 140Q140 140 190 105"/></g><g fill="#0C1322" stroke="#3DD9FF" stroke-width="2"><circle cx="70" cy="70" r="12"/><circle cx="70" cy="140" r="12"/><rect x="190" y="80" width="70" height="40" rx="10" stroke="#8B7BFF"/></g><text x="225" y="104" fill="#E8EEF8" font-size="10" text-anchor="middle">evidence</text><text x="70" y="26" fill="#9AA7C0" font-size="10" text-anchor="middle">uncertain sensing</text></svg></div></article>
+</div></section>
+
+<section id="ongoing"><div class="w">
+<h2>Exploring the next generation of intelligent robots</h2>
+<p class="sub">Early-stage learning and exploration. There are no validated results yet.</p>
+<div class="grid g2">
+<div class="card"><span class="badge b-on">ONGOING</span><h3>Vision-based behaviour cloning in MuJoCo</h3><ul><li>Exploring PyTorch policies that map visual observations to actions</li><li>Investigating behaviour cloning from demonstrations</li><li>Motivated by learning navigation policies from expert-planner demonstrations</li><li>Evaluation against held-out demonstrations is planned</li></ul><p><i>Status: ongoing exploration. No validated results yet.</i></p></div>
+<div class="card"><span class="badge b-on">ONGOING</span><h3>Robot learning with NVIDIA Isaac Lab</h3><ul><li>Exploring simulation environments</li><li>Learning policy-training and evaluation workflows</li><li>Building familiarity with simulated multi-DOF robotic tasks</li></ul><p><i>Status: ongoing exploration. No trained policies or validated results yet.</i></p></div></div>
+</div></section>
+
+<section id="software"><div class="w">
+<h2>Software development</h2>
+<p class="sub">I am a developer as well as a researcher. I have developed, administered and maintained three live client websites (Coretek, Holistic Homeopathy and RIICAS) using React.js, Node.js, MongoDB, MySQL and REST APIs.</p>
+<div class="grid g3" id="sw"></div>
+</div></section>
+
+<section id="hardware"><div class="w">
+<h2>From digital systems to physical hardware</h2>
+<p class="sub">Hands-on work with real circuits, sensors and actuators. This is separate from my simulation-based robotics research above.</p>
+<div class="grid g2" id="hw"></div>
+</div></section>
+
+<section id="experience"><div class="w">
+<h2>Professional experience</h2><p class="sub">Select an entry to expand it.</p>
+<div class="tl" id="tl"></div>
+</div></section>
+
+<section id="publications"><div class="w">
+<h2>Research &amp; publications</h2>
+<p class="sub">Zenodo preprints / research records. These are not peer-reviewed journal articles.</p>
+<div class="grid" id="pubs"></div>
+</div></section>
+
+<section id="skills"><div class="w">
+<h2>Technical skills</h2>
+<p class="sub">C++ is working knowledge. Behaviour cloning and Isaac Lab are ongoing exploratory areas.</p>
+<div class="grid g3" id="sk"></div>
+</div></section>
+
+<section id="education"><div class="w">
+<h2>Education</h2>
+<div class="grid g3">
+<div class="card edu"><div class="y">2024 – 2026</div><h3>Master of Computer Applications</h3><p>Indira Gandhi National Open University (IGNOU). Final semester completed; final results pending. Degree not yet awarded.</p></div>
+<div class="card edu"><div class="y">2023</div><h3>B.Sc. (Honours) Computer Science</h3><p>Atma Ram Sanatan Dharma College, University of Delhi. CGPA 8.176/10, First Division.</p></div>
+<div class="card edu"><div class="y">Schooling</div><h3>Jawahar Navodaya Vidyalaya</h3><p>Kangra, Himachal Pradesh.</p></div></div>
+</div></section>
+
+<section id="places"><div class="w">
+<h2>Where I've worked</h2>
+<p class="lead">Eleven places across India, from the hills of the north-east to the southern coast.</p>
+<div class="mapgrid"><div class="card mapcard"><svg viewBox="0 0 520 600" role="img" aria-label="Map of India marking Baghmara in Meghalaya, Surat, Wayanad, Coimbatore, Bhopal, Mumbai, Mandi, Delhi, Bengaluru, Hyderabad and Kangra"><path d="M-98.7,648L-98.7,309.2L-98.7,-82.9M-19.9,648L-19.9,309.2L-19.9,-82.9M58.9,648L58.9,309.2L58.9,-82.9M137.8,648L137.8,309.2L137.8,-82.9M216.6,648L216.6,309.2L216.6,-82.9M295.4,648L295.4,309.2L295.4,-82.9M374.2,648L374.2,309.2L374.2,-82.9M453.1,648L453.1,309.2L453.1,-82.9M531.9,648L531.9,309.2L531.9,-82.9M-98.7,648L-59.3,648L-19.9,648L19.5,648L58.9,648L98.3,648L137.8,648L177.2,648L216.6,648L256,648L295.4,648L334.8,648L374.2,648L413.6,648L453.1,648L492.5,648L531.9,648L571.3,648L610.7,648M-98.7,569L-59.3,569L-19.9,569L19.5,569L58.9,569L98.3,569L137.8,569L177.2,569L216.6,569L256,569L295.4,569L334.8,569L374.2,569L413.6,569L453.1,569L492.5,569L531.9,569L571.3,569L610.7,569M-98.7,489.5L-59.3,489.5L-19.9,489.5L19.5,489.5L58.9,489.5L98.3,489.5L137.8,489.5L177.2,489.5L216.6,489.5L256,489.5L295.4,489.5L334.8,489.5L374.2,489.5L413.6,489.5L453.1,489.5L492.5,489.5L531.9,489.5L571.3,489.5L610.7,489.5M-98.7,408.7L-59.3,408.7L-19.9,408.7L19.5,408.7L58.9,408.7L98.3,408.7L137.8,408.7L177.2,408.7L216.6,408.7L256,408.7L295.4,408.7L334.8,408.7L374.2,408.7L413.6,408.7L453.1,408.7L492.5,408.7L531.9,408.7L571.3,408.7L610.7,408.7M-98.7,326.1L-59.3,326.1L-19.9,326.1L19.5,326.1L58.9,326.1L98.3,326.1L137.8,326.1L177.2,326.1L216.6,326.1L256,326.1L295.4,326.1L334.8,326.1L374.2,326.1L413.6,326.1L453.1,326.1L492.5,326.1L531.9,326.1L571.3,326.1L610.7,326.1M-98.7,240.7L-59.3,240.7L-19.9,240.7L19.5,240.7L58.9,240.7L98.3,240.7L137.8,240.7L177.2,240.7L216.6,240.7L256,240.7L295.4,240.7L334.8,240.7L374.2,240.7L413.6,240.7L453.1,240.7L492.5,240.7L531.9,240.7L571.3,240.7L610.7,240.7M-98.7,151.8L-59.3,151.8L-19.9,151.8L19.5,151.8L58.9,151.8L98.3,151.8L137.8,151.8L177.2,151.8L216.6,151.8L256,151.8L295.4,151.8L334.8,151.8L374.2,151.8L413.6,151.8L453.1,151.8L492.5,151.8L531.9,151.8L571.3,151.8L610.7,151.8M-98.7,58.3L-59.3,58.3L-19.9,58.3L19.5,58.3L58.9,58.3L98.3,58.3L137.8,58.3L177.2,58.3L216.6,58.3L256,58.3L295.4,58.3L334.8,58.3L374.2,58.3L413.6,58.3L453.1,58.3L492.5,58.3L531.9,58.3L571.3,58.3L610.7,58.3M-98.7,-41.2L-59.3,-41.2L-19.9,-41.2L19.5,-41.2L58.9,-41.2L98.3,-41.2L137.8,-41.2L177.2,-41.2L216.6,-41.2L256,-41.2L295.4,-41.2L334.8,-41.2L374.2,-41.2L413.6,-41.2L453.1,-41.2L492.5,-41.2L531.9,-41.2L571.3,-41.2L610.7,-41.2" class="gr"/><path d="M30,260.5L31.1,259.7L31.9,259.3L33.4,258.9L35.1,258.6L36.6,258.6L38.8,258.6L38.9,253.4L39.1,253L39.4,252.7L39.7,252.6L40,252.7L40.4,253.4L41,253.4L41.6,253L42.9,253.3L44,253.1L45,253.4L46.9,253.4L50.1,253.3L52,253.3L53.2,254.1L54.5,255L55.9,255.2L57.9,255.1L59.3,254.7L60,253.9L60.5,253.1L63.5,251.9L66.7,250.9L67.6,250.8L67.9,251.3L67.7,252.3L68.1,253.2L69.3,253.8L70.2,253.9L71,253.8L71.6,253.5L72.9,252.1L73.6,251.8L74.4,251.8L75.4,251.1L75.4,250.6L74.8,250.4L74.3,249.6L74.4,249L74.2,248.1L74.3,247.3L74.7,246.7L75.5,246.1L75,244.9L73.9,242.6L72.8,239.6L71.5,237.1L70,234.9L69.2,233.3L69.3,229.8L69.2,229.1L68.7,228.6L67.9,228.4L66.9,228.7L66,228.8L64.1,228.7L63.1,228.4L60.5,224.8L60.2,223.4L60.1,222L61,219.5L61.3,217.1L61.4,214.9L61.3,214.3L60.8,213.6L59.9,213L57.5,212.9L54.7,212.2L52.6,210.9L51.2,210.2L50.8,209.6L50.6,209.1L50.9,206.4L51.6,203.4L52.1,202.5L53,201.6L53.6,200.9L54.6,200.1L57.3,197.2L59.7,193.3L61.2,190.5L62,189.7L62.8,189L63.9,188.2L65.3,187.4L66.6,187.4L67.9,188.1L68.8,188.9L69.2,190.8L69.8,191.9L70.6,192.7L71.5,193L72.7,192.9L77.6,190.8L79.3,190.4L83.2,190.1L86,189.3L88.4,188.5L88.7,187L89.6,184.7L92.5,181.6L93.3,180.3L94.1,177.7L95,175.4L95.8,174.4L100.3,171.8L104.7,169.4L105.4,168.3L108.3,163.3L109.9,159.9L110.3,158.9L111.2,155.9L112.2,153L113.6,152.3L116.6,151.2L119,150.1L120.2,148.8L120.9,147.7L120.8,146.6L120.1,145.3L120.3,144.6L120.4,143.9L122.1,142.3L125.4,137.7L127.3,135.5L128,135.5L130,134.2L132,132.8L131.9,132.2L131.6,131.4L130.5,131L130.2,130.1L130.4,128.7L131.4,124.9L131.1,123.8L130.1,120.3L130.3,119.4L130.7,118.4L132,117.1L133.6,116L138.9,113.3L139.9,113.1L141.8,112.4L142.9,111L143,109.8L142.5,109.1L141.5,108.1L139.4,107.2L137.6,106.4L134.4,106.5L132.8,105.8L132.4,105.3L132.2,103.7L132.4,100.9L132,100.6L131.3,100.9L129.6,100.6L127.6,100.6L126.8,99.9L127.2,98.9L127.1,97.7L126.8,96.5L126.5,96.2L125.5,95.9L124,94.9L122.7,93.6L122.1,92.7L121.8,92.1L121.9,91.8L122.8,90.6L123.9,89.1L124.2,87.7L124.4,86.7L124,86L123.1,85.1L122.1,84.4L121.7,83.7L121.6,82.7L122,81.4L123.2,80.5L125.4,79.5L126,78.4L125.9,77.6L125.3,77.3L123.8,77.3L121.2,77L120.8,76.6L120.5,76L120.5,75.3L121,74.6L121.7,73.8L121.5,72.9L120.8,71.9L119,71.2L118.8,70.2L119,69.4L119.6,68.2L120.1,67.3L121.4,64.9L122.9,64.4L124.7,63.6L126.7,62.8L129.8,63.4L131.4,63.7L134.4,64.5L137,65.1L139.7,65.2L140.7,65.2L141.9,65.9L144.9,67.2L147.3,67.8L149,67.8L151.3,66.7L152.5,65.7L154.2,64.6L156.2,64.7L160.7,63L161.6,63.2L162.9,63.3L164.5,62.4L165.3,61.2L165.5,60.6L165.9,60.2L167.6,59.4L169.3,58.4L169.8,57.1L170.1,56.2L171.9,55L173.9,53.7L176,52.4L178.3,51L180.3,49.7L181.9,48.7L181.9,48.7L182,48.9L182.7,49.4L183.4,49.6L184.2,49.1L185.2,48.8L185.7,49L185.8,49.6L185.2,52.3L185.2,53.4L186.2,55.7L187.6,59.3L188.8,62.7L189.5,64.9L190.2,65.8L193.2,66.8L195.6,67.5L197.1,68.8L198.7,69.9L199.8,70.7L200.3,71.6L200.4,72.5L200.4,73.1L199.8,73.8L196.9,75.7L196.6,76.3L196.5,77.1L197.1,79.5L197.4,81L197.5,84L197.7,86.9L198.7,88.2L199.5,89L200,89.8L201,90.8L201.9,91.6L202.6,92L202.9,93.1L202.8,94.3L202.4,95.3L202.5,95.9L203.1,96.3L204,97.3L204.1,98.8L204.1,99.9L204.4,100.8L204.5,101.9L204.2,104.5L204.3,105.5L204.3,105.7L203.5,105.7L202.8,106.1L201.9,107.8L200.8,108.2L199.5,108.3L198.3,107.3L197.2,106.3L196.9,105.7L196.7,104.6L196.1,103.9L195,104.2L193.3,104.3L191.6,104.6L191.2,104.8L191.2,105.3L191.6,106.3L192,107.6L192.2,109.4L192.7,110.6L192.9,111L195.7,114.6L196.5,115.3L196.6,115.8L196.4,117.1L195.9,118.6L196,119.8L196.9,121.1L197.7,122.1L197,123.3L196.5,124.8L197,125.4L196.7,127.5L197,127.9L197.5,128.1L198.4,127.9L199.2,127.4L200,127.3L200.4,127.4L201,125.9L201.5,125.6L202.5,126.1L204.5,129L206.2,131.5L206.6,132L207,132.3L208.6,133.6L209.7,134.4L211.3,134.1L213.3,134.1L214.6,134.9L215.2,135.4L215.3,135.5L215.4,135.5L217.9,137.5L218.9,137.3L219.6,137.9L219.8,139.3L219.5,140.7L219.6,141.4L220.7,141.5L223,142.5L225.1,143.3L226.2,143.6L227.3,144.2L228.4,145.2L230.3,146.5L232.1,147.5L232.5,148.8L231.8,148.5L230.9,148.6L229.9,149.2L229.5,149.6L227.4,151.9L226.3,152.6L225.2,153.6L222.9,156.7L221.6,159.6L220.6,162.2L220.6,164.2L220.2,166.4L219.3,167.7L218.7,168.1L217.9,170L217.4,172.2L217.7,173L218.9,173.9L220.1,174.9L221.7,175.9L223.2,176.9L224.2,177L224.4,176.4L224.7,175.9L225.9,176.2L227.2,177.2L228,177.9L228.4,178.2L230.7,179.4L232.6,180.5L235,181.8L235.6,182.7L236.1,183.5L237.3,184.7L240,186.7L242.4,188.2L244.3,189.4L245.8,190.2L246.5,190.1L247.3,189.6L247.9,189.4L248.7,189.6L249.9,190.2L252.7,192.2L255.2,193.7L258,193.4L258.8,193.6L259.3,195L259.7,196.4L262.8,197.3L264.9,197.7L267.2,198.5L268.4,199L269.7,198.3L269.9,197.7L270.9,197.3L272.6,197.5L275.6,198.6L276.9,198.9L278,197.9L280,197.4L281.1,196.9L283.2,198L287.2,199.4L289.3,200.3L289.8,201.2L289.9,202L289.9,204L290.4,204.9L294.4,206.9L295.7,207.7L296.8,208L297.4,208.1L297.8,208.3L298.2,209.5L298.5,209.7L299.2,210L300,210.2L302.6,209.2L304.4,208.5L305.6,208.6L306.5,209.5L306.6,210.7L307,212L307.9,212.6L308.9,212.7L311.3,211.8L313.2,212.5L315,212.7L317,213.1L317.7,213.4L319.7,214.5L322.2,215.6L323.2,215.5L327.2,213.4L327.5,213.7L328.4,215.6L329.6,216.3L331.5,216.9L333.5,215.8L335,216.1L336.9,216.2L338.7,215.7L340.3,215.6L342.6,216.5L343.1,216.3L343.6,215.7L344.5,212.9L345.3,210.5L345.2,209L344.5,206.9L342.6,204.1L342.4,203.2L343.1,198.4L343.8,195.6L344.4,194.2L345,192.3L345.2,191.4L345,190.6L344.4,190.1L344.3,189.5L344.4,189L344.9,188.8L347,188.4L349.4,187.6L350.4,187.2L351.1,186.8L351.8,186.2L352.5,186.2L354.6,187.1L355.4,187.7L355.8,189.5L356.1,190.2L355.8,192L354.5,196.4L354.8,198L355.8,199.2L356.7,200L356.6,200.3L354.7,201.8L354.4,202.5L354.8,203.2L355.5,203.8L355.9,204.5L356.2,206.3L357.2,206.8L359.1,208L360.8,208.9L363.7,208.3L364.5,208.7L365.9,209.1L367.1,209.2L367.7,209.5L368.1,209.8L368,210.2L368.1,210.6L369.7,210.7L370.5,210.9L373.3,210.5L376.1,210L377.5,208.3L378.1,208.2L379.7,207.6L381.3,208.2L383.1,209.2L384,209.5L385.9,209.6L387.7,209.5L392.1,209.1L394.5,209.3L396.8,208L397.2,208L398.2,209L400.6,209.1L401.9,208.6L403.3,208.2L404.2,208.1L404.9,208.1L405.7,208.2L406.6,207.8L406.9,207.1L406.9,206.1L406.2,204.9L405.7,204.2L405.7,203.8L405.8,203L406.2,201.8L407.1,200.5L406.5,199.1L405.6,197.6L405,197.5L403.4,197.8L401.7,197.8L400.4,196.9L399.4,195.7L399.1,194.8L399.4,193.6L399.9,192.5L400,192.1L401.2,192.1L403,192.3L404.4,192.7L405.4,192.7L407.4,191.3L408.3,191.2L409.3,190.9L409.7,190.7L410,190.9L411.2,191L412.3,191L413.3,190.6L414.4,190L416.2,188.8L416.6,188L416.6,187.4L416.3,187L415.9,186.7L416,186.2L416.8,185.2L419.7,183.8L422.1,182L423.4,180.7L424,179L424.8,177.3L425.5,176.6L427.2,176.1L432,175.5L433.5,174.8L435.7,173.5L436.9,172.4L437.5,171.6L437.6,170.6L439,170.3L440.3,168.8L441.9,167.3L444.7,166L447.1,164.2L447.9,164.5L448.9,165.3L449.3,166.3L449.4,166.7L452.5,167.3L453.1,167.2L455.3,168L457.5,169L458.6,169.3L459.2,169.2L459.7,168.9L460.3,168L460.8,167.4L461.2,167.2L461.2,166.2L464.2,164.2L467,162.8L469.4,161.8L470.1,162.2L470.9,163L471.9,165L472.5,165.5L474.2,165.2L474.4,165.4L474.2,166.1L473.1,167L471.7,167.8L470.8,168.4L471,170.5L471,171.3L471.4,171.5L474.3,169.4L475.7,169L476.2,169.5L476.3,170.6L477.5,173L478,174.1L475.1,177L474,178.4L474.1,178.9L474,179.4L473.2,180.2L473.3,180.5L473.9,180.9L474.6,181.3L475,181.2L475.6,180.6L478.3,179.6L479.1,179.8L481,181.3L481.9,181.4L484.3,181.8L485.8,181.2L486.9,181.7L489.1,183.6L489.7,183.9L489.5,185.1L489.4,186.3L489.9,187.3L490,188.2L489.9,188.9L489.4,189.5L488.1,189.8L487.1,190.7L485.3,192.1L484,193.2L483,194.2L482.6,195.2L482.7,196.5L483,197.8L486.2,202.7L486.2,203.6L485.2,203.8L483.9,203.3L482.7,202.5L481.4,200.4L480.4,199.7L479.3,199.6L473.1,200.7L471.8,201L469.8,201.8L468.4,203.4L467.4,204.8L466.3,205.4L464.7,206.5L460.4,209.9L457.9,211.4L456.2,211.9L455.1,212.7L454.5,214L454,214.9L453.8,217.1L454.1,219.9L454.8,221.6L455.1,222L455.2,222.5L454.5,223.5L453.7,224.2L453.3,224.8L452.9,227.3L452.2,228.5L450.9,230.3L449.7,231.6L447.8,232.7L447.1,233.5L446.4,235.1L446,236.4L446,236.9L446.2,237.4L447,237.8L447.9,238.3L448.4,239L448.5,239.8L447.8,241.9L446.5,244.8L445,247L443.6,249.1L443.2,249.8L441.9,252.5L440.7,256.1L440,258.5L439.3,260.2L438.5,260.2L437.4,259.7L435,259L433.5,258.4L432.3,257.9L431.5,257.9L430.4,258.3L429.3,258.5L428.6,258.2L427.1,256.7L426.7,256.9L426.4,257.6L427.4,261.9L428.1,263.5L428,266.1L427.7,269.4L427.3,272.9L427.1,273.8L426.4,274.7L425.5,275L424.7,274.6L424.1,274.7L423.9,275.3L424.1,276.8L423.3,278.5L422.7,280L422.9,281.5L423.2,282.9L424.1,286.1L424.1,287.3L423.9,288.4L423.4,288.8L422.6,288.7L422.2,289.2L421.9,289.8L421,292.2L420.1,292.5L419.2,292.1L417.9,290.5L417.1,290L416.6,290L416.4,290.5L416,291.4L415.7,292.1L414.8,292.6L414.6,291.5L414.2,285.3L413.8,283.3L413.5,280.6L413.1,279.8L412.5,278.3L412,277L411.5,276.4L411.2,274L411.1,271.1L411.1,269.7L410.3,266.8L409.6,263.5L408.7,263.6L408.2,262.8L407.8,262.8L406.5,263.6L405.4,263.3L404.6,263.4L404.6,264.9L404.8,266.6L404.5,267.1L402.4,269L401.9,270.3L402,271.6L402.2,273.4L401.9,274.3L401,275.1L399.8,275.6L398.7,275.3L398.1,274.6L397.4,272.8L396.9,271.8L396.3,271.5L395.8,271.8L395.8,273L395.8,273.9L395.7,274L395.3,273.9L395,273.4L394,268.8L392.6,265.2L392.6,263.9L393,262.1L393.6,259.4L395.3,257.7L395.5,257L395.8,256.4L396.2,256.3L398.3,256.4L399,256.2L399.6,255.4L400.6,254.7L401.5,254.5L402.2,254.4L403.3,255L403.8,254.6L404.2,253.5L404.7,252.4L405,251.9L405.8,251.6L406.8,251.6L407.1,251.3L407.4,251L407.6,249.5L408.9,246.1L409.4,244.7L409.4,244.4L409.4,242.8L409.7,242.5L411.8,243.3L412.8,243.3L413.3,243L413.4,242.4L413.2,241.7L411.7,240.4L409,238.8L406.6,237.7L402,237.9L397.5,238.2L396.2,238.1L394.6,237.6L390.6,237.7L385.7,237.9L383.9,237.8L383,237.8L381.1,238L378.2,237.5L376.1,236.9L374.3,236.2L372.1,235.6L371.6,235.6L371.3,235.4L371.1,234.8L371,234.1L371.5,230.9L371.1,226L371.4,224.2L369.7,220.2L369.1,219.5L368.2,219.4L367.7,220L367.5,220.9L367.8,222L367.1,223.1L365.8,223.5L364.3,223.1L363,222.6L361.4,221.4L360.2,219.7L360.1,217.8L359.5,216.6L358.8,216L358.2,215.9L357.7,216L357.2,216.6L357.6,217.3L358.2,218.2L358,218.8L357.5,218.9L356.9,218.6L355.8,218.8L354.7,218.3L354.1,218.3L353.4,218.1L353.4,217L352.5,215.6L350.9,214.1L349.3,213.2L348.5,213.3L348.2,214.4L348.2,214.7L348.8,214.9L349.6,215.6L349.8,216.2L349.6,216.7L348.7,217.8L347.9,218.7L346.4,220.1L345.1,221.7L344.8,222.9L344.3,224L344,225.2L344.4,226L345,226.5L346.7,226.9L348.5,228.5L349.8,230.7L350.6,231.3L352.1,232.1L354.8,232.1L355.3,232.8L355.7,234.3L356.2,234.9L357.6,235.6L357.7,236.2L357.4,236.8L356.7,237.3L355.6,237.6L354.5,237.7L353.4,237.6L351.7,237.4L349.9,237.4L348.6,241.4L347.7,242.8L347.1,242.7L345.7,242.1L345,242.2L343.4,245.7L343.2,246.5L343.1,247.2L344,248.5L345,249.6L346.2,250.1L347.2,249.7L348,250.2L349,251.3L350.6,252L352.8,252.4L354.1,253.3L354.2,254L354.2,254.8L354,256.8L353.7,258L352.5,261L351.6,263.6L352.1,264.9L352.4,265.4L352.7,265.8L353.7,266.8L354.4,267.7L353.8,270.2L354.1,270.8L355.4,271.3L356.9,271.6L357.4,272L356.1,274.5L356.4,276.3L356.9,277.9L357.2,280.6L357.3,280.8L357.2,281.5L358,283.6L359.2,287.6L359.3,289.1L359.3,290.7L358.9,293.3L357.6,293.3L358.8,295.1L359.1,296.4L359.3,298.2L357.9,298.4L357,298.2L356.2,296.6L355.8,298L354.5,299.3L354,298.7L353.7,298L353.6,296.8L354.4,292.2L354.2,291.7L353.8,291.3L353.1,291.1L352.8,290.2L351.6,295.1L352.1,297.1L351.9,298.1L349.8,298.8L347.5,297L347.3,296.4L347.1,297.4L346.7,298.7L344.7,298.4L343.6,297.5L344.3,295.8L345.6,291.7L345.8,289.9L344.1,288.6L342.6,287.8L341.8,285.9L342.1,287.9L342.9,288.7L344,289.2L345.2,290.2L344.4,291.5L343.5,292.3L341.9,295.2L339.9,296.9L337.6,298.2L330.1,300L328.5,300.7L326.2,303L324.7,305.2L324.4,307.4L325.3,309.8L326,313.5L326.5,314.3L325.8,315.6L324.3,317.1L323.2,319L323.3,320.1L323,320.8L319.1,323.2L318.2,324.5L317.1,325.9L315.8,325.2L315,325.2L316.1,326.3L315.9,327L315.6,327.4L314.6,327.8L308.8,329.6L304.5,331.2L303.2,331.1L303.4,330.6L304.2,330.2L304.2,328.3L303.3,327.9L302.7,327.8L299.3,330.1L298,332.4L298.3,332.8L299,332.7L301.2,331.4L302.3,331.8L302.4,332.3L299,334.3L291.8,340.7L291.5,341.9L290.5,343.4L289.3,344.7L286.9,347.9L282.5,352.8L281.3,354.5L274.2,358.2L272.9,359.4L270,362.9L267,365.9L263.5,368.3L257.5,371.4L253.8,374.3L252.7,376.3L252.5,377L252.9,377.9L253.6,378.8L253.8,379.5L253.4,380.8L253.3,381.5L252.2,383.2L250.3,384.4L244.4,387L243.6,386.9L238.7,386.4L236.9,386.9L236.1,388L234.4,393L232.8,394.3L232.2,395.5L232,396.3L231,396.3L230.2,395.9L229.6,396.2L228.9,394.5L227.7,394.2L226.8,394.1L222.6,395.8L221.2,397.1L218.2,403.4L217.4,407.5L218.1,412L219.2,415.6L219.4,417.2L219.3,419.3L218.7,420.4L218.4,421.6L218.8,424.1L220.1,427.3L220.4,428.7L220.5,430.1L221.4,433.4L220.8,432.8L220.2,431.4L219.1,429.7L217.6,431.4L218.4,432.7L221.2,434.1L222,435.4L220.2,446.2L218.8,450.1L217.2,452.6L216.3,453.6L214.3,457.5L213,462.4L212.7,464.2L213.3,466.3L212.6,467.5L211.7,468.4L213.4,468L214,469.1L214.2,470.3L214.2,477.2L214.1,484.3L212.8,484.6L211.3,484.7L210.1,484.5L209.2,484.2L207,484.6L205.8,485.4L204.8,486.7L204.9,488.9L200.8,494.6L199.9,496.4L199.5,498.2L200.1,499.2L201.1,500.2L202.5,500.5L205.1,500.9L206.5,501.5L207.3,502.4L204.2,501.4L200.5,501.2L191.7,503.8L189.4,505.7L188.1,507.2L187.2,510.9L187,513.3L186,515.3L181.4,518.4L178.5,519.4L177.4,520.2L174,519.1L170.3,516.4L168.8,514.9L163.3,507.9L162.2,507L161.2,504L160.9,502.9L160.7,502.5L160.1,502.2L159.9,501.7L158.7,498.3L158.2,494.7L157.4,490.7L158,490.9L158.9,492.3L159.4,494.2L159.5,496.9L160.1,497.2L160.8,496.9L159,490.8L157.4,489.2L157,489.1L156.6,488.1L156.6,486.9L156.7,486.3L155.5,484.3L155,483L152.3,476.9L151.1,472.5L149.2,467.7L147.9,465.9L146,462.2L144.4,460.4L142.7,458.1L141.4,457L140.8,456.5L136.9,448.3L135.7,443.7L134.7,441.6L134.1,440L132.7,433L132.7,431.8L132.6,430.4L131.6,427.4L129.8,424.3L129.3,422.3L129.4,421.5L128.2,418.4L128,417L127.3,415.6L126.4,414.5L125.5,413.5L123.4,410.3L122.6,409.6L121.2,407.5L120.2,403.7L118.9,402.2L120.9,402.2L119.7,400.9L119,399.9L118.4,399.4L119.3,398L117.8,398L116.9,397.1L115.8,394.5L113.7,391.5L113.4,389.9L111.6,384.8L110,372.6L108.5,367.2L108.7,365.7L107,360.9L106.1,357.8L105.8,355.1L105.3,353.3L104.9,349.8L104.2,348.7L104.2,348L104.6,346.5L105.9,344L106.3,342.4L105.8,340.2L104.6,342.5L103.6,343.2L103.1,341.5L103.1,339.1L103,338.6L103.3,337.8L106.1,338.1L102.9,336.7L102.5,335.9L102.4,335.2L103,334.1L101.9,333.1L101.5,330.1L101.1,329.4L101,328.9L101.6,324.7L104.3,316.6L104.6,314.7L104.3,312.1L103.7,310L103.4,307.8L103.3,307.2L102.3,307L101.4,306.2L100.3,302.9L101.3,301.9L102,301.2L101,301.5L100.1,301.4L101.8,299.9L103.2,298.7L106.6,297.4L108,296.5L105.9,297.3L103.7,297.6L99,297.4L99.8,294.4L100.6,293.3L101.5,292.8L100.2,292.9L98.7,292.7L99.2,289.5L100.4,288.9L101.6,288.7L103.2,288.3L101.5,287.8L99.8,287.5L97.7,288.1L95.7,287.7L93.3,287.7L94.3,288.1L95.3,289.1L94.8,290.8L94.3,291.8L93,292.5L92,293.6L91.6,294.6L91.1,295.3L92.1,295.8L93.2,296.1L93.8,296.9L94.5,298L94.5,300.2L91.7,305.4L90.7,306.6L83.7,309.7L81,311.4L75.1,313.6L72.8,314L70.3,313.6L66.6,311.9L60.9,307.6L59.5,306.2L55,300.7L51.7,297.7L49.2,295L46.2,292.4L43.3,288.9L42.7,287.3L42.9,285.7L44,284.8L45.2,285.2L46.2,286.6L46.9,287.2L47.5,287.4L51.9,285.3L53.5,285.4L54.6,284.4L56.1,284.6L59,282.9L60.3,282.9L61.7,282.5L64.1,278.4L65.9,275.7L67,275.2L66.9,274.5L66.7,273.7L65.8,273.9L65.2,274.7L64.7,275.7L64.3,276.2L62.9,275.7L62,275.8L60.8,276.1L56.6,277.7L54.8,279.1L53.7,279.3L46.9,277.8L40.3,274.3L37.5,272L35.7,269L34,265.4L34.5,264.4L37.3,262.3L39.6,260.6L37.5,261.3L35.2,262.4L34.1,263.1L32.8,264.6L31.1,265L30.5,262.7ZM435.6,540L434.6,541.3L432.7,537.3L431.9,537.1L431.9,535.2L432.3,534.4L434.5,533.6L435.1,534L436.2,537.7ZM433.1,531.7L431.6,533.2L430.9,532.2L431.2,531.6L431.8,531.3L432.5,530.8ZM423.8,517.4L424.2,518.1L423.4,517.9L422.5,517.1L422.7,516.2L423.1,515.9ZM428.5,523.4L427.3,523.4L426.9,522.7L426.4,522L426.8,521.3L427.5,521.1L428.4,522.3L428.6,523ZM430,520.5L429.3,521.1L429,521L429,520.6L428.9,520.3L428.8,519.7L428.7,518.7L429.3,517.9L429.9,518L429.6,518.9ZM418.2,503.3L417.5,503.4L417.1,502.9L417,502.2L417.4,501.8L417.8,501.6L418.1,501.6L418.5,502.7ZM413.7,480.6L413.2,481.2L411.6,480.7L411.7,479.1L411.3,477.5L411.6,476.8L412.8,475.6L413.8,475.1L414.5,476.7L414.8,478.2ZM416.7,467.3L415.9,467.7L415.1,467.2L415.8,466.6L415.9,465.3L416.6,466L416.6,466.9ZM417.2,464.8L416.8,465.2L416.3,464.8L414.9,461.9L414.6,460.1L414.2,459.4L414.7,458.5L415.4,458.2L415.7,457.2L415.9,455.6L416.4,454.3L416.7,453.9L417.9,453.9L418.2,453.7L418,452.5L417.4,451.9L417.1,451.6L417.1,448.6L417.3,447.4L417.8,446.6L417.4,444.8L417.6,444.1L418.5,443.2L418.9,441.2L418.5,440.6L419.3,437.5L419.3,435.4L420.4,433.4L422,432.4L422.5,432.4L422.6,434.1L422.7,434.7L421.8,435.8L422.7,437.2L422.6,437.6L422.2,438.7L421.6,439.8L420.8,440.2L420.1,441.6L419.7,442.2L421,443.6L421.4,448.7L420.5,450.1L419.4,450.4L419.6,453.7L419.5,454.4L418.4,456.1L418.1,456.8L417.5,457.5L417.8,458.3L418.3,458.7L418.3,459.4L417.9,461.2L417.8,463.2ZM421.8,456.8L422.5,459L421.3,458L420.8,457.4L421.4,456.9ZM417.1,443.4L416.6,444.5L416.5,442.2L416.7,441.9L417,441.9L417.3,442.1ZM102.8,470.2L102.6,470.3L102.6,470L102.8,469.6L102.9,469.3L103,469.3L103,469.6L102.9,470ZM107.3,517.1L107.1,517.3L106.8,517.4L106.7,517.4L106.6,517.2L106.6,517L106.8,517.2L107.1,517.1L107.4,516.6L107.5,516.4L107.5,516.5L107.5,516.8Z" class="land"/><g class="mk" data-i="0" style="--d:-0.0s"><circle class="pu" cx="384.3" cy="237.2" r="6"/><circle class="dot" cx="384.3" cy="237.2" r="5.5"/><text x="372.3" y="241.2" text-anchor="end">Baghmara</text></g><g class="mk" data-i="1" style="--d:-0.3s"><circle class="pu" cx="103.5" cy="306.3" r="6"/><circle class="dot" cx="103.5" cy="306.3" r="5.5"/><text x="91.5" y="310.3" text-anchor="end">Surat</text></g><g class="mk" data-i="2" style="--d:-0.6s"><circle class="pu" cx="155.6" cy="462.4" r="6"/><circle class="dot" cx="155.6" cy="462.4" r="5.5"/><text x="143.6" y="466.4" text-anchor="end">Wayanad</text></g><g class="mk" data-i="3" style="--d:-0.9s"><circle class="pu" cx="168.7" cy="473.1" r="6"/><circle class="dot" cx="168.7" cy="473.1" r="5.5"/><text x="180.7" y="477.1" text-anchor="start">Coimbatore</text></g><g class="mk" data-i="4" style="--d:-1.2s"><circle class="pu" cx="175.8" cy="270.8" r="6"/><circle class="dot" cx="175.8" cy="270.8" r="5.5"/><text x="187.8" y="274.8" text-anchor="start">Bhopal</text></g><g class="mk" data-i="5" style="--d:-1.5s"><circle class="pu" cx="104.3" cy="341.4" r="6"/><circle class="dot" cx="104.3" cy="341.4" r="5.5"/><text x="92.3" y="345.4" text-anchor="end">Mumbai</text></g><g class="mk" data-i="6" style="--d:-1.8s"><circle class="pu" cx="168.2" cy="120.4" r="6"/><circle class="dot" cx="168.2" cy="120.4" r="5.5"/><text x="180.2" y="124.4" text-anchor="start">Mandi</text></g><g class="mk" data-i="7" style="--d:-2.1s"><circle class="pu" cx="172.6" cy="176.9" r="6"/><circle class="dot" cx="172.6" cy="176.9" r="5.5"/><text x="184.6" y="180.9" text-anchor="start">Delhi</text></g><g class="mk" data-i="8" style="--d:-2.4s"><circle class="pu" cx="178.6" cy="441.7" r="6"/><circle class="dot" cx="178.6" cy="441.7" r="5.5"/><text x="190.6" y="445.7" text-anchor="start">Bengaluru</text></g><g class="mk" data-i="9" style="--d:-2.7s"><circle class="pu" cx="192.6" cy="369.7" r="6"/><circle class="dot" cx="192.6" cy="369.7" r="5.5"/><text x="204.6" y="373.7" text-anchor="start">Hyderabad</text></g><g class="mk" data-i="10" style="--d:-3.0s"><circle class="pu" cx="157.8" cy="113.1" r="6"/><circle class="dot" cx="157.8" cy="113.1" r="5.5"/><text x="145.8" y="117.1" text-anchor="end">Kangra</text></g></svg><small class="cap">Simplified map for illustration</small></div></div>
+</div></section>
+<section id="contact"><div class="w">
+<h2>Have an interesting project, research idea or opportunity?</h2>
+<p class="sub">I'm always interested in connecting with researchers, engineers, institutions and people building meaningful technology. Whether it's robotics research, AI, software development or an exciting collaboration, feel free to reach out.</p>
+<div class="grid g2"><div class="card">
+<p>Email: <a href="mailto:akshitsharma20022@gmail.com">akshitsharma20022@gmail.com</a></p>
+<p>Phone: <a href="tel:+917018279498">+91 70182 79498</a></p>
+<p>Location: Himachal Pradesh, India</p>
+<div class="row"><span class="soc" id="soc2"></span><a class="btn" href="mailto:akshitsharma20022@gmail.com" aria-label="Email">Email me</a><a class="btn p" href="mailto:akshitsharma20022@gmail.com?subject=CV%20request" data-cv>Download CV</a></div></div>
+<form class="card" id="f" novalidate>
+<label>Full name *<input name="name" required autocomplete="name"></label>
+<label>Email address *<input name="email" type="email" required autocomplete="email"></label>
+<label>Subject<input name="subject"></label>
+<label>Message *<textarea name="message" rows="5" required></textarea></label>
+<input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<button class="btn p" id="send" type="submit">Send message</button><div id="st" role="status"></div></form></div>
+</div></section>
+</main>
+<footer>An engineer's mind. A researcher's curiosity. A builder's approach.</footer>
+<button class="btn" id="top" aria-label="Back to top">↑</button>
+
+<script>
+// ===== Configure here =====
+var CFG={linkedin:"",github:"https://github.com/Akshit-Sh",cv:"Akshit_Sharma_CV.pdf",formspree:""}; // add real URLs; empty values stay hidden / fall back safely
+var TO="akshitsharma20022@gmail.com";
+var $=function(s){return document.querySelector(s)};
+var tags=function(a){return a.map(function(t){return '<span class="tg">'+t+'</span>'}).join("")};
+var NAV=["Home","About","Research","Projects","Experience","Publications","Skills","Education","Places","Contact"];
+$("#nl").innerHTML=NAV.map(function(n){return '<li><a href="#'+n.toLowerCase()+'">'+n+'</a></li>'}).join("");
+$("#menu").onclick=function(){var o=$("#nl").classList.toggle("o");this.setAttribute("aria-expanded",o)};
+$("#nl").onclick=function(){$("#nl").classList.remove("o")};
+// roles
+var R=["Robotics & AI Researcher","Software Developer","Autonomous Systems Enthusiast","Embedded Systems & Robotics"],ri=0,rl=$("#role");
+if(!matchMedia("(prefers-reduced-motion:reduce)").matches)setInterval(function(){ri=(ri+1)%R.length;rl.textContent=R[ri]},2600);
+// social + cv
+var ic={linkedin:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3V9.5Zm7 0h3.8v1.6c.6-1 1.9-1.9 3.8-1.9 4 0 4.4 2.600 4.400 6V21h-4v-5c0-1.300 0-3-1.900-3s-2.100 1.400-2.100 2.900V21h-4V9.500Z"/></svg>',github:'<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-3.200 19.500c.5.100.7-.2.7-.5v-1.800c-2.800.6-3.400-1.300-3.400-1.300-.5-1.200-1.100-1.500-1.100-1.500-.9-.6.100-.6.100-.6 1 .1 1.500 1 1.500 1 .9 1.500 2.300 1.100 2.900.8.1-.7.4-1.100.6-1.400-2.200-.3-4.600-1.100-4.600-5 0-1.100.4-2 1-2.700-.1-.3-.4-1.300.1-2.700 0 0 .8-.3 2.700 1a9.400 9.400 0 0 1 5 0c1.900-1.300 2.700-1 2.700-1 .5 1.400.2 2.400.1 2.700.6.700 1 1.600 1 2.700 0 3.900-2.400 4.700-4.600 5 .4.300.7.900.7 1.900v2.800c0 .3.200.6.700.5A10 10 0 0 0 12 2Z"/></svg>'};
+var soc=["linkedin","github"].filter(function(k){return CFG[k]}).map(function(k){return '<a href="'+CFG[k]+'" target="_blank" rel="noopener" aria-label="'+k+'">'+ic[k]+'</a>'}).join("");
+$("#soc").innerHTML=soc;$("#soc2").innerHTML=soc;
+document.querySelectorAll("[data-cv]").forEach(function(a){if(!CFG.cv)a.href="mailto:"+TO+"?subject=CV%20request"});
+if(CFG.cv)document.querySelectorAll("[data-cv]").forEach(function(a){a.href=CFG.cv;a.setAttribute("download","Akshit_Sharma_CV.pdf");});
+// data
+$("#t4").innerHTML=tags(["Python","PyTorch","DINOv2","Visual correspondence","Kabsch","RANSAC","Statistical validation","pytest"]);
+$("#t1").innerHTML=tags(["Python","PyTorch","ROS 2","Gazebo","RGB camera","2D LiDAR","Sensor fusion"]);
+$("#t2").innerHTML=tags(["ROS 2 Humble","Gazebo Classic","TurtleBot3","Python","TF2","A*","LiDAR"]);
+var RI=[["Learning-based robot navigation","Policies that map perception to motion.","Developing interest"],["Imitation learning and behaviour cloning","Learning from expert demonstrations.","Developing interest"],["Multimodal perception and sensor fusion","Combining camera and LiDAR features.","Project experience"],["Autonomous navigation and collision avoidance","Planning, waypoint following and obstacle handling.","Project experience"],["Multi-agent and cooperative robotics","Coordination and failure-aware task assignment.","Project experience"],["Safe and constrained learning for robotics","Keeping learned behaviour within safety limits.","Developing interest"],["Reliable perception under uncertainty","Checking when visual and geometric information can be trusted.","Project experience"],["Visual correspondence and geometric verification","Matching what a robot sees across frames and checking it in 3D.","Project experience"],["Reproducible robotics research","Held-out evaluation, statistical tests and automated testing.","Project experience"],["Failure-resilient autonomy","Detecting faults and recovering safely in the field.","Developing interest"],["Multi-sensor fusion and fault detection","Spotting when one sensor stops being trustworthy.","Developing interest"],["Optimization-based planning and control","Closed-loop control and planning formulations.","Developing interest"]];
+var RS=['<circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/>','<path d="M4 6h8v6H4zM12 12h8v6h-8z"/>','<circle cx="8" cy="12" r="4"/><circle cx="16" cy="12" r="4"/>','<path d="M3 20 12 4l9 16zM12 10v4"/>','<circle cx="12" cy="6" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="M12 9 5 15M12 9l7 6"/>','<path d="M12 3 4 6v6c0 5 4 8 8 9 4-1 8-4 8-9V6z"/>','<path d="M3 17c4-12 6 6 9-6s6 4 9-6"/>'];
+$("#ri").innerHTML=RI.map(function(r,i){var p=r[2]=="Project experience";return '<div class="card"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="'+(p?"#3DD9FF":"#8B7BFF")+'" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'+RS[i]+'</svg><h3 style="margin-top:10px">'+r[0]+'</h3><p>'+r[1]+'</p><span class="badge '+(p?"b-sim":"b-lit")+'">'+r[2]+'</span></div>'}).join("");
+var SW=[["Full-stack responsive web application","End-to-end frontend and database development.",["HTML","CSS","JavaScript","MongoDB","Mongoose"]],["NEWSMAN, news application","Integrates a third-party news API.",["React.js","REST API"]],["TextUtils","Text conversion and one-click copy.",["React.js"]],["YouTube front-end clone","Static interface recreation.",["HTML","CSS"]],["Snake game","Interactive browser game.",["HTML","CSS","JavaScript"]],["Live client websites","Coretek, Holistic Homeopathy and RIICAS: developed, administered and maintained.",["React.js","Node.js","MongoDB","MySQL","REST APIs"]]];
+$("#sw").innerHTML=SW.map(function(s){return '<div class="card"><h3>'+s[0]+'</h3><p>'+s[1]+'</p><div class="tags">'+tags(s[2])+'</div></div>'}).join("");
+var HW=[["IIT Roorkee, Research Intern, Dept. of Electrical Engineering","April 2026 – May 2026","Supervisor: Prof. Siba Kumar Patro. Project: Arduino-based closed-loop buck converter control.",["Built and tested the controller on physical hardware","Combined analogue voltage feedback with PWM actuation","Calibrated sensor feedback and debugged the sensing–computation–actuation chain","Evaluated stability, duty-cycle behaviour, measurement noise and disturbance response under variable loads"]],["MNNIT Allahabad, Technical Training","August 2025 – October 2025","Arduino, sensors and embedded systems.",["Arduino Uno and microcontrollers","Circuit connections","Sensor interfacing and actuator control","Embedded systems fundamentals"]],["STEM Trainer, KV Teachers / IIT Delhi IHFC","April 2026 – Present","",["Hands-on sessions on robotics, AI, drones and 3D printing","Arduino boards, sensors, actuators and components","Embedded programming and circuit connections","Hardware and software troubleshooting"]],["STEM / ATL Instructor, Jawahar Navodaya Vidyalaya (via Cograd)","November 2025 – May 2026","",["Built Arduino-based ultrasonic obstacle-avoidance robots","Embedded firmware, sensor integration and motor control","Debugged physical circuits and code","Guided learners in understanding autonomous robot behaviour"]]];
+var HV=['<path d="M4 32h40l8-18 10 36 10-36 8 18h30"/><rect x="120" y="18" width="36" height="28" rx="4"/><path d="M156 32h40"/><circle cx="138" cy="32" r="5"/>','<rect x="60" y="14" width="80" height="36" rx="5"/><path d="M72 14V4M88 14V4M104 14V4M120 14V4M72 50v10M88 50v10M104 50v10M120 50v10"/><circle cx="100" cy="32" r="8"/>','<circle cx="40" cy="32" r="14"/><path d="M54 32h40M94 32l10-12v24zM110 32h60"/><circle cx="176" cy="32" r="6"/>','<rect x="20" y="30" width="70" height="22" rx="4"/><circle cx="36" cy="54" r="6"/><circle cx="74" cy="54" r="6"/><path d="M90 38h24M124 24a14 14 0 0 1 0 28M136 18a22 22 0 0 1 0 40"/>'];
+$("#hw").innerHTML=HW.map(function(h,i){return '<div class="card hw"><svg class="hwv" viewBox="0 0 200 64" fill="none" stroke="#6FEAB0" stroke-opacity=".7" stroke-width="1.5" aria-hidden="true">'+HV[i%HV.length]+'</svg><span class="badge b-hw">Physical hardware</span><h3>'+h[0]+'</h3><p style="color:var(--cy)">'+h[1]+'</p>'+(h[2]?'<p>'+h[2]+'</p>':'')+'<ul>'+h[3].map(function(x){return '<li>'+x+'</li>'}).join("")+'</ul></div>'}).join("");
+var EX=[["Software Developer & Website Administrator, Freelance","Coretek, Holistic Homeopathy, RIICAS","January 2024 – Present","Developed and maintained three live client websites using React.js, Node.js, MongoDB, MySQL and REST APIs. Website enhancements, debugging and maintenance."],["Technical Support, Seznik Lifestyle Pvt. Ltd.","","January 2025 – Present","Application troubleshooting, technical issue diagnosis and coordination with the development team."],["STEM Trainer, KV Teachers / IIT Delhi IHFC","","April 2026 – Present","Robotics, AI, drones and 3D printing, with hands-on hardware and software integration."],["STEM / ATL Instructor, Jawahar Navodaya Vidyalaya (Cograd)","","November 2025 – May 2026","Arduino robotics and physical hardware training."],["Computer Science Teacher, Himalayan Public School","","April 2025 – September 2025","Computer Science education and practical technical instruction."],["Associate Graphic Designer, Seznik Lifestyle Pvt. Ltd.","","March 2024 – August 2024","Digital assets, design and web-related creative work."]];
+$("#tl").innerHTML=EX.map(function(e,i){return '<button aria-expanded="'+(i==0)+'"><b>'+e[0]+'</b><small>'+e[2]+'</small><div class="d">'+(e[1]?e[1]+'. ':'')+e[3]+'</div></button>'}).join("");
+$("#tl").onclick=function(ev){var b=ev.target.closest("button");if(b)b.setAttribute("aria-expanded",b.getAttribute("aria-expanded")!="true")};
+var PB=[["A Three-Robot Inspection Testbed in ROS 2 and Gazebo Classic: Static-World A* Navigation and Separate Language-Grounded Task Planning","Simulation study","24089918"],["Long-Term Reliability in Multi-Robot Inspection: Deployment Challenges and Evidence-Aware Task Coordination","Literature-based analysis and proposal","24445572"],["Feature-Level Fusion of RGB Camera and 2-D LiDAR for Local Occupancy Estimation and Reactive Navigation: A Controlled Simulation Study","Simulation study","22721365"]];
+$("#pubs").innerHTML=PB.map(function(p){return '<div class="card pub"><div class="y">2026</div><div><h3 style="font-size:18px">'+p[0]+'</h3><p>'+p[1]+', Zenodo preprint / research record</p><a href="https://doi.org/10.5281/zenodo.'+p[2]+'" target="_blank" rel="noopener">doi.org/10.5281/zenodo.'+p[2]+'</a></div></div>'}).join("");
+var SK=[["Programming","Python, JavaScript, Java, C++ (working knowledge), HTML, CSS"],["AI & machine learning","PyTorch, Machine Learning, Deep Learning, Feature Extraction, Behaviour Cloning (exploratory)"],["Robotics","ROS 2 Humble, Gazebo Classic, TurtleBot3, TF2, A*, Occupancy Grids, Autonomous Navigation, Multi-Robot Systems"],["Perception","RGB Camera Processing, 2D LiDAR Processing, Multimodal Sensor Fusion, RGB–LiDAR Feature Fusion, Learning-Based Perception, Learned Occupancy Estimation"],["Computer vision","DINOv2, Visual Correspondence, Geometric Verification, Mutual Nearest-Neighbour Matching, Kabsch, RANSAC"],["Experimental evaluation","Held-out Evaluation, Statistical Validation, Precision, Recall, IoU, PCK, Bootstrap Confidence Intervals, Wilcoxon Tests"],["Software development","React.js, Node.js, Express.js, REST APIs, MongoDB, MySQL, Mongoose"],["Embedded systems","Arduino, Microcontrollers, Sensors, Actuators, PWM, Analogue Feedback, Closed-Loop Control"],["Tools","Linux, Git, GitHub, pytest, Reproducible Experimentation, RViz, MuJoCo, NVIDIA Isaac Lab (exploratory)"]];
+$("#sk").innerHTML=SK.map(function(s){return '<div class="card sk"><h3>'+s[0]+'</h3><div class="tags">'+tags(s[1].split(", "))+'</div></div>'}).join("");
+// contact form
+var f=$("#f"),st=$("#st");
+function mail(d){location.href="mailto:"+TO+"?subject="+encodeURIComponent(d.subject||"Portfolio enquiry from "+d.name)+"&body="+encodeURIComponent(d.message+"\n\nFrom: "+d.name+" ("+d.email+")")}
+f.onsubmit=function(e){e.preventDefault();var d=Object.fromEntries(new FormData(f));
+if(d._gotcha)return;
+if(!d.name.trim()||!/^\S+@\S+\.\S+$/.test(d.email)||!d.message.trim()){st.style.color="#FF8A8A";st.textContent="Enter your name, a valid email address and a message.";return}
+if(!CFG.formspree){st.style.color="var(--cy)";st.textContent="Opening your email app with the message filled in. Press send there to deliver it.";mail(d);return}
+var b=$("#send");b.disabled=true;b.textContent="Sending…";
+fetch(CFG.formspree,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(d)}).then(function(r){if(!r.ok)throw 0;st.style.color="#6FEAB0";st.textContent="Message sent. Thank you, I'll reply soon.";f.reset()}).catch(function(){st.style.color="#FF8A8A";st.innerHTML='The message did not send. <a href="mailto:'+TO+'">Email me directly</a> instead.'}).finally(function(){b.disabled=false;b.textContent="Send message"})};
+// top + reveal
+var tp=$("#top");addEventListener("scroll",function(){tp.classList.toggle("s",scrollY>700)},{passive:true});
+tp.onclick=function(){scrollTo({top:0,behavior:"smooth"})};
+
+// reveal on scroll
+var RM=matchMedia("(prefers-reduced-motion:reduce)").matches;
+var els=document.querySelectorAll(".card,section h2,.sub");
+if("IntersectionObserver"in window&&!RM){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.08});els.forEach(function(el){el.classList.add("rv");io.observe(el)})}
+// nav highlight
+var links=[].slice.call(document.querySelectorAll("#nl a"));
+if("IntersectionObserver"in window){var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle("act",a.getAttribute("href")=="#"+e.target.id)})}})},{rootMargin:"-45% 0px -50% 0px"});document.querySelectorAll("main section").forEach(function(x){so.observe(x)})}
+// subtle neural-network background
+(function(){var c=$("#bg");if(!c||RM)return;var x=c.getContext("2d"),W,H,P=[];function rs(){W=c.width=innerWidth;H=c.height=innerHeight;P=[];var n=Math.min(46,Math.floor(W*H/32000));for(var i=0;i<n;i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.25,vy:(Math.random()-.5)*.25})}rs();addEventListener("resize",rs);
+function t(){x.clearRect(0,0,W,H);P.forEach(function(p){p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1});
+for(var i=0;i<P.length;i++){for(var j=i+1;j<P.length;j++){var dx=P[i].x-P[j].x,dy=P[i].y-P[j].y,d=Math.sqrt(dx*dx+dy*dy);if(d<150){x.strokeStyle="rgba(74,123,255,"+(.18*(1-d/150))+")";x.beginPath();x.moveTo(P[i].x,P[i].y);x.lineTo(P[j].x,P[j].y);x.stroke()}}x.fillStyle="rgba(61,217,255,.45)";x.fillRect(P[i].x-1,P[i].y-1,2,2)}
+if(!document.hidden)requestAnimationFrame(t);else setTimeout(t,500)}t()})();
+
+// ===== HUD scene =====
+(function(){var hs=$("#hs"),NS="http://www.w3.org/2000/svg";if(!hs)return;
+function el(t,a,p){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);if(p)p.appendChild(e);return e}
+[[24,46,68,"LiDAR","#3DD9FF"],[98,46,68,"Camera","#8B7BFF"],[172,46,68,"Odometry","#4A7BFF"]].forEach(function(c){var g=el("g",{},$("#chips"));el("rect",{x:c[0],y:c[1],width:c[2],height:20,rx:2,fill:"#0C1322","fill-opacity":.9,stroke:c[4],"stroke-opacity":.7},g);el("circle",{cx:c[0]+9,cy:c[1]+10,r:2.5,fill:c[4],"class":"bk"},g);el("text",{x:c[0]+17,y:c[1]+13.5,"font-size":9.5,fill:"#C9D6EE"},g).textContent=c[3]});
+var pc=$("#pc");for(var a=-70;a<=70;a+=3){var th=a*Math.PI/180,r=Math.min(200/Math.cos(th),100/Math.max(Math.abs(Math.sin(th)),.01))+Math.random()*3;if(r>230)continue;el("circle",{cx:134+r*Math.sin(th),cy:486-r*Math.cos(th),r:1.7,fill:"#3DD9FF","class":"pt",style:"animation-delay:-"+(Math.random()*3).toFixed(2)+"s"},pc)}
+var og=$("#og"),cells=[];for(var y=0;y<20;y++)for(var x=0;x<20;x++){var w=x<1||x>18||y<1||(x>5&&x<9&&y>6&&y<10)||(x>12&&x<16&&y>11&&y<14);cells.push([el("rect",{x:x*3.3,y:y*3.3,width:2.9,height:2.9,fill:w?"#3DD9FF":"#8B7BFF","fill-opacity":w?.85:.12},og),w])}
+var nn=$("#nn"),L=[[4,300],[5,358],[3,416]].map(function(l){var a=[];for(var i=0;i<l[0];i++)a.push([l[1],312+i*60/(l[0]-1)]);return a});
+for(var i=0;i<2;i++)L[i].forEach(function(a){L[i+1].forEach(function(b){el("line",{x1:a[0],y1:a[1],x2:b[0],y2:b[1],stroke:"#8B7BFF","stroke-opacity":.3},nn)})});
+L.forEach(function(l,li){l.forEach(function(p,i){el("circle",{cx:p[0],cy:p[1],r:4,fill:li==2?"#3DD9FF":"#8B7BFF","class":"nn",style:"animation-delay:-"+(li*.8+i*.3).toFixed(1)+"s"},nn)})});
+var tel=$("#tel"),pw=$("#pwm"),Rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function f(v){return(v<0?"":"+")+v.toFixed(1)}
+function tick(){var t=hs.getCurrentTime(),w=2*Math.PI*t/6-1.5708;tel.textContent="Arm joints: "+f(-3+17*Math.sin(w))+"°, "+f(59+19*Math.sin(w))+"°, "+f(-15+20*Math.sin(w))+"°   ·   Nearest obstacle: "+(3.4+.3*Math.sin(t)).toFixed(1)+" m";pw.textContent=Math.round(62+8*Math.sin(t*1.7))+"%";
+for(var k=0;k<10;k++){var c=cells[Math.floor(Math.random()*400)];if(!c[1])c[0].setAttribute("fill-opacity",Math.random()<.2?.6:.12)}}
+tick();if(Rm){hs.pauseAnimations()}else setInterval(tick,500)})();
+// nav status + scroll progress
+(function(){var n=$("nav .w"),s=document.createElement("span");s.className="sys";s.textContent="Open to opportunities";n.insertBefore(s,$("nav .cvb"));var pg=$("#pg");function u(){var h=document.documentElement.scrollHeight-innerHeight,p=h>0?Math.min(100,Math.round(scrollY/h*100)):0;pg.style.width=p+"%";void 0}addEventListener("scroll",u,{passive:true});u();
+document.querySelectorAll("main section").forEach(function(sec,i){var h=sec.querySelector("h2");if(h){var t=document.createElement("span");t.className="tag";t.textContent=("0"+i).slice(-2)+" — "+sec.id.charAt(0).toUpperCase()+sec.id.slice(1);h.parentNode.insertBefore(t,h)}})})();
+// places map hover
+(function(){document.querySelectorAll("#places .mk").forEach(function(e){e.addEventListener("mouseenter",function(){e.classList.add("on")});e.addEventListener("mouseleave",function(){e.classList.remove("on")});e.addEventListener("click",function(){e.classList.toggle("on")})})})();
+</script>
+</body>
+</html>
